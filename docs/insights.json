@@ -1,0 +1,41 @@
+{
+  "total_sales": 18621812.089999996,
+  "total_profit": 3763281.29,
+  "total_orders": 56623,
+  "average_order_value": 328.8736395104463,
+  "best_selling_product": {
+    "product_name": "Smart Watch Fit",
+    "sales": 1551774.11,
+    "profit": 271966.78,
+    "quantity": 8287
+  },
+  "most_profitable_product": {
+    "product_name": "Smartphone X1",
+    "sales": 3509957.87,
+    "profit": 475963.18,
+    "quantity": 6878
+  },
+  "top_category": {
+    "product_category": "Electronics",
+    "sales": 10062398.08,
+    "profit": 1545207.4
+  },
+  "most_profitable_state": {
+    "state": "California",
+    "sales": 3361282.62,
+    "profit": 679906.42
+  },
+  "peak_sales_month": {
+    "year_month": "2024-08",
+    "sales": 573245.18
+  },
+  "repeat_customer_rate": 0.9568067226890756,
+  "average_rating": 4.01371510303544,
+  "recommendations": [
+    "Increase inventory and promotions around the top category during November and December demand spikes.",
+    "Use loyalty campaigns for repeat customers because multi-order buyers contribute a large share of revenue.",
+    "Audit low-margin products with high discount rates and rebalance promotional depth by category.",
+    "Prioritize regional campaigns in the highest-profit states and replicate their category mix in comparable markets.",
+    "Improve delivery experience for orders with high shipping cost to protect customer ratings and profit margin."
+  ]
+}
